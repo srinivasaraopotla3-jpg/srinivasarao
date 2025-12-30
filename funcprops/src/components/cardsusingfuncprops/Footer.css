@@ -1,0 +1,64 @@
+.footer {
+  background-color: #1c1c1c;
+  color: #fff;
+  padding: 40px 60px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-logo img {
+  width: 70px;
+}
+
+.footer-column {
+  min-width: 180px;
+  margin-bottom: 20px;
+}
+
+.footer-column h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.footer-column p {
+  font-size: 14px;
+  margin: 6px 0;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.footer-column p:hover {
+  color: #fff;
+}
+
+.store-badge {
+  width: 140px;
+  display: block;
+  margin: 10px 0;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 20px;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  color: #aaa;
+}
+
+.social-icons span {
+  margin-left: 10px;
+  cursor: pointer;
+  font-size: 16px;
+}
